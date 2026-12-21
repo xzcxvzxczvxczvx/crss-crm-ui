@@ -1,0 +1,203 @@
+/* Twenty CRM design tokens, re-implemented from measured values.
+   Source commit: c7cd7b78f7852574bea4ca7ff3b29dd0bb1713a5
+   Measured from packages/twenty-ui/src/theme/constants/{ThemeLight,ThemeDark,ThemeCommon}.ts
+   and twenty-front layout/navigation/record-table modules. See DESIGN_TOKENS.md for citations.
+   Values kept in color(display-p3 ...) form exactly as Twenty expresses them (P3 gamut). */
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* backgrounds */
+  --t-background-primary: color(display-p3 1 1 1);
+  --t-background-secondary: color(display-p3 0.988 0.988 0.988);
+  --t-background-tertiary: color(display-p3 0.945 0.945 0.945);
+  --t-background-quaternary: color(display-p3 0.922 0.922 0.922);
+  --t-background-inverted-primary: color(display-p3 0.2 0.2 0.2);
+  --t-background-primary-inverted: color(display-p3 0.2 0.2 0.2);
+  --t-background-primary-inverted-hover: color(display-p3 0.4 0.4 0.4);
+  --t-background-danger: color(display-p3 0.985 0.925 0.925);
+  --t-background-transparent-primary: color(display-p3 1 1 1 / 0.5);
+  --t-background-transparent-secondary: color(display-p3 1 1 1 / 0.4);
+  --t-background-transparent-strong: color(display-p3 0 0 0 / 0.161);
+  --t-background-transparent-medium: color(display-p3 0 0 0 / 0.078);
+  --t-background-transparent-light: color(display-p3 0 0 0 / 0.039);
+  --t-background-transparent-lighter: color(display-p3 0 0 0 / 0.02);
+
+  /* font colors */
+  --t-font-color-primary: color(display-p3 0.2 0.2 0.2);
+  --t-font-color-secondary: color(display-p3 0.4 0.4 0.4);
+  --t-font-color-tertiary: color(display-p3 0.6 0.6 0.6);
+  --t-font-color-light: color(display-p3 0.702 0.702 0.702);
+  --t-font-color-extra-light: color(display-p3 0.8 0.8 0.8);
+  --t-font-color-inverted: color(display-p3 1 1 1);
+  --t-font-color-on-accent: color(display-p3 1 1 1);
+  --t-font-color-danger: color(display-p3 0.83 0.329 0.324);
+
+  /* border colors */
+  --t-border-color-strong: color(display-p3 0.839 0.839 0.839);
+  --t-border-color-medium: color(display-p3 0.922 0.922 0.922);
+  --t-border-color-light: color(display-p3 0.945 0.945 0.945);
+  --t-border-color-blue: color(display-p3 0.685 0.74 0.957);
+  --t-border-color-danger: color(display-p3 0.984 0.812 0.811);
+
+  /* accent / blue */
+  --t-accent-primary: color(display-p3 0.831 0.87 1);
+  --t-accent-secondary: color(display-p3 0.831 0.87 1);
+  --t-accent-tertiary: color(display-p3 0.933 0.948 0.992);
+  --t-accent-quaternary: color(display-p3 0.971 0.977 0.998);
+  --t-accent-accent9: color(display-p3 0.276 0.384 0.837);
+  --t-accent-accent10: color(display-p3 0.234 0.343 0.801);
+  --t-accent-accent11: color(display-p3 0.256 0.354 0.755);
+
+  /* named solids used by chips/status */
+  --t-color-blue: color(display-p3 0.276 0.384 0.837);
+  --t-color-green: color(display-p3 0.332 0.634 0.442);
+  --t-color-red: color(display-p3 0.83 0.329 0.324);
+  --t-color-orange: color(display-p3 0.9 0.45 0.2);
+  --t-color-yellow: color(display-p3 1 0.92 0.22);
+  --t-color-gray: color(display-p3 0.6 0.6 0.6);
+
+  /* tag text + background (subset actually used) */
+  --t-tag-text-blue: color(display-p3 0.256 0.354 0.755);
+  --t-tag-bg-blue: color(display-p3 0.933 0.948 0.992);
+  --t-tag-text-green: color(display-p3 0.19 0.5 0.32);
+  --t-tag-bg-green: color(display-p3 0.913 0.964 0.925);
+  --t-tag-text-red: color(display-p3 0.744 0.234 0.222);
+  --t-tag-bg-red: color(display-p3 0.985 0.925 0.925);
+  --t-tag-text-orange: color(display-p3 0.76 0.34 0);
+  --t-tag-bg-orange: color(display-p3 0.989 0.938 0.85);
+  --t-tag-text-gray: color(display-p3 0.4 0.4 0.4);
+  --t-tag-bg-gray: color(display-p3 0.976 0.976 0.976);
+
+  /* shadows */
+  --t-box-shadow-light: 0px 2px 4px 0px color(display-p3 0 0 0 / 0.039),
+    0px 0px 4px 0px color(display-p3 0 0 0 / 0.078);
+  --t-box-shadow-strong: 2px 4px 16px 0px color(display-p3 0 0 0 / 0.161),
+    0px 2px 4px 0px color(display-p3 0 0 0 / 0.078);
+  --t-box-shadow-sidebar: -4px 4px 4px 0px rgba(0, 0, 0, 0.005);
+  --t-overlay-backdrop: color(display-p3 0 0 0 / 0.722);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --t-background-primary: color(display-p3 0.09 0.09 0.09);
+  --t-background-secondary: color(display-p3 0.106 0.106 0.106);
+  --t-background-tertiary: color(display-p3 0.114 0.114 0.114);
+  --t-background-quaternary: color(display-p3 0.133 0.133 0.133);
+  --t-background-inverted-primary: color(display-p3 0.922 0.922 0.922);
+  --t-background-primary-inverted: color(display-p3 0.922 0.922 0.922);
+  --t-background-primary-inverted-hover: color(display-p3 0.702 0.702 0.702);
+  --t-background-danger: color(display-p3 0.211 0.081 0.099);
+  --t-background-transparent-primary: color(display-p3 0 0 0 / 0.5);
+  --t-background-transparent-secondary: color(display-p3 0 0 0 / 0.4);
+  --t-background-transparent-strong: color(display-p3 1 1 1 / 0.141);
+  --t-background-transparent-medium: color(display-p3 1 1 1 / 0.102);
+  --t-background-transparent-light: color(display-p3 1 1 1 / 0.059);
+  --t-background-transparent-lighter: color(display-p3 1 1 1 / 0.031);
+
+  --t-font-color-primary: color(display-p3 0.922 0.922 0.922);
+  --t-font-color-secondary: color(display-p3 0.702 0.702 0.702);
+  --t-font-color-tertiary: color(display-p3 0.506 0.506 0.506);
+  --t-font-color-light: color(display-p3 0.4 0.4 0.4);
+  --t-font-color-extra-light: color(display-p3 0.298 0.298 0.298);
+  --t-font-color-inverted: color(display-p3 0.09 0.09 0.09);
+  --t-font-color-on-accent: color(display-p3 1 1 1);
+  --t-font-color-danger: color(display-p3 0.83 0.329 0.324);
+
+  --t-border-color-strong: color(display-p3 0.282 0.282 0.282);
+  --t-border-color-medium: color(display-p3 0.133 0.133 0.133);
+  --t-border-color-light: color(display-p3 0.114 0.114 0.114);
+  --t-border-color-blue: color(display-p3 0.245 0.309 0.575);
+  --t-border-color-danger: color(display-p3 0.348 0.11 0.142);
+
+  --t-accent-primary: color(display-p3 0.163 0.22 0.439);
+  --t-accent-secondary: color(display-p3 0.163 0.22 0.439);
+  --t-accent-tertiary: color(display-p3 0.105 0.141 0.275);
+  --t-accent-quaternary: color(display-p3 0.081 0.089 0.144);
+  --t-accent-accent9: color(display-p3 0.276 0.384 0.837);
+  --t-accent-accent10: color(display-p3 0.354 0.445 0.866);
+  --t-accent-accent11: color(display-p3 0.63 0.69 1);
+
+  --t-color-blue: color(display-p3 0.276 0.384 0.837);
+  --t-color-green: color(display-p3 0.332 0.634 0.442);
+  --t-color-red: color(display-p3 0.83 0.329 0.324);
+  --t-color-orange: color(display-p3 0.9 0.45 0.2);
+  --t-color-yellow: color(display-p3 1 0.92 0.22);
+  --t-color-gray: color(display-p3 0.298 0.298 0.298);
+
+  --t-tag-text-blue: color(display-p3 0.63 0.69 1);
+  --t-tag-bg-blue: color(display-p3 0.105 0.141 0.275);
+  --t-tag-text-green: color(display-p3 0.434 0.828 0.573);
+  --t-tag-bg-green: color(display-p3 0.1 0.173 0.133);
+  --t-tag-text-red: color(display-p3 1 0.57 0.55);
+  --t-tag-bg-red: color(display-p3 0.211 0.081 0.099);
+  --t-tag-text-orange: color(display-p3 1 0.63 0.38);
+  --t-tag-bg-orange: color(display-p3 0.189 0.12 0.056);
+  --t-tag-text-gray: color(display-p3 0.702 0.702 0.702);
+  --t-tag-bg-gray: color(display-p3 0.098 0.098 0.098);
+
+  --t-box-shadow-light: 0px 2px 4px 0px rgba(0, 0, 0, 0.04),
+    0px 0px 4px 0px rgba(0, 0, 0, 0.08);
+  --t-box-shadow-strong: 2px 4px 16px 0px rgba(0, 0, 0, 0.16),
+    0px 2px 4px 0px rgba(0, 0, 0, 0.08);
+  --t-box-shadow-sidebar: -4px 4px 4px 0px rgba(0, 0, 0, 0.03);
+  --t-overlay-backdrop: color(display-p3 0 0 0 / 0.722);
+}
+
+:root {
+  /* typography (theme-independent) */
+  --t-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --t-font-family-mono: 'DM Mono', monospace;
+  --t-font-size-xxs: 0.625rem;  /* 10px */
+  --t-font-size-xs: 0.85rem;    /* 13.6px */
+  --t-font-size-sm: 0.92rem;    /* 14.72px */
+  --t-font-size-md: 1rem;       /* 16px */
+  --t-font-size-lg: 1.23rem;    /* 19.68px */
+  --t-font-size-xl: 1.54rem;    /* 24.64px */
+  --t-font-size-xxl: 1.85rem;   /* 29.6px */
+  --t-font-weight-regular: 400;
+  --t-font-weight-medium: 500;
+  --t-font-weight-semibold: 600;
+  --t-line-height-md: 1.1;
+  --t-line-height-lg: 1.5;
+
+  /* spacing (base unit 4px) */
+  --t-spacing-0_5: 2px;
+  --t-spacing-1: 4px;
+  --t-spacing-1_5: 6px;
+  --t-spacing-2: 8px;
+  --t-spacing-3: 12px;
+  --t-spacing-4: 16px;
+  --t-spacing-5: 20px;
+  --t-spacing-6: 24px;
+  --t-spacing-7: 28px;
+  --t-spacing-8: 32px;
+
+  /* border radius */
+  --t-border-radius-xs: 2px;
+  --t-border-radius-sm: 4px;
+  --t-border-radius-sm-round: 4px;
+  --t-border-radius-md: 8px;
+  --t-border-radius-lg: 16px;
+  --t-border-radius-pill: 999px;
+
+  /* layout dimensions */
+  --t-nav-width: 220px;
+  --t-nav-collapsed-width: 48px;
+  --t-row-height: 32px;
+  --t-side-panel-width: 500px;
+  --t-icon-size-sm: 14px;
+  --t-icon-size-md: 16px;
+  --t-icon-size-lg: 20px;
+  --t-icon-size-xl: 24px;
+  /* icon stroke (ThemeCommon.ts icon.stroke) */
+  --t-icon-stroke-sm: 1.6;
+  --t-icon-stroke-md: 2;
+  --t-icon-stroke-lg: 2.5;
+  /* app header row height (AppHeaderHeight.ts) */
+  --t-app-header-height: 48px;
+  --t-table-cell-padding: 8px;
+  --t-table-checkbox-col-width: 32px;
+}

@@ -1,0 +1,14 @@
+[
+  {"key":"record_header","selector":".t-record-header","props":["min-height","background-color","border-bottom","padding","gap"]},
+  {"key":"breadcrumb","selector":".t-breadcrumb","props":["font-size","color","gap"]},
+  {"key":"breadcrumb_icon","selector":".t-breadcrumb .t-bc-object svg","index":0,"props":["width","height"]},
+  {"key":"breadcrumb_sep","selector":".t-bc-sep","props":["color"]},
+  {"key":"record_title","selector":".t-record-title","props":["font-size","font-weight","color"]},
+  {"key":"widget_card","selector":".t-widget-card","index":0,"props":["border","border-radius","background-color","padding"]},
+  {"key":"widget_head","selector":".t-widget-head","index":0,"props":["height","font-size","font-weight","color"]},
+  {"key":"field_row","selector":".t-field-row","index":0,"props":["gap","min-height"]},
+  {"key":"field_label","selector":".t-field-label","index":0,"props":["width","gap","font-size","color","height"]},
+  {"key":"field_label_icon","selector":".t-field-label svg","index":0,"props":["width","height","color"]},
+  {"key":"field_value","selector":".t-field-value","index":0,"props":["font-size","color"]},
+  {"key":"field_value_link","selector":".t-field-value a","index":0,"props":["color"]}
+]

@@ -1,0 +1,121 @@
+{
+  "record_header": {
+    "count": 1,
+    "style": {
+      "min-height": "48px",
+      "background-color": "color(display-p3 0.988 0.988 0.988)",
+      "border-bottom": "1px solid color(display-p3 0.922 0.922 0.922)",
+      "padding": "0px 12px",
+      "gap": "8px",
+      "__w": 1361,
+      "__h": 48
+    }
+  },
+  "breadcrumb": {
+    "count": 1,
+    "style": {
+      "font-size": "16px",
+      "color": "color(display-p3 0.6 0.6 0.6)",
+      "gap": "4px",
+      "__w": 75.53125,
+      "__h": 20
+    }
+  },
+  "breadcrumb_icon": {
+    "count": 1,
+    "style": {
+      "width": "16px",
+      "height": "16px",
+      "__w": 16,
+      "__h": 16
+    }
+  },
+  "breadcrumb_sep": {
+    "count": 1,
+    "style": {
+      "color": "color(display-p3 0.6 0.6 0.6)",
+      "__w": 5.765625,
+      "__h": 20
+    }
+  },
+  "record_title": {
+    "count": 1,
+    "style": {
+      "font-size": "16px",
+      "font-weight": "600",
+      "color": "color(display-p3 0.2 0.2 0.2)",
+      "__w": 288.40625,
+      "__h": 20
+    }
+  },
+  "widget_card": {
+    "count": 6,
+    "style": {
+      "border": "1px solid color(display-p3 0.945 0.945 0.945)",
+      "border-radius": "8px",
+      "background-color": "color(display-p3 0.988 0.988 0.988)",
+      "padding": "8px",
+      "__w": 668.5,
+      "__h": 242
+    }
+  },
+  "widget_head": {
+    "count": 6,
+    "style": {
+      "height": "24px",
+      "font-size": "16px",
+      "font-weight": "500",
+      "color": "color(display-p3 0.2 0.2 0.2)",
+      "__w": 650.5,
+      "__h": 24
+    }
+  },
+  "field_row": {
+    "count": 22,
+    "style": {
+      "gap": "4px",
+      "min-height": "24px",
+      "__w": 650.5,
+      "__h": 24
+    }
+  },
+  "field_label": {
+    "count": 22,
+    "style": {
+      "width": "90px",
+      "gap": "4px",
+      "font-size": "14.72px",
+      "color": "color(display-p3 0.6 0.6 0.6)",
+      "height": "24px",
+      "__w": 90,
+      "__h": 24
+    }
+  },
+  "field_label_icon": {
+    "count": 22,
+    "style": {
+      "width": "16px",
+      "height": "16px",
+      "color": "color(display-p3 0.6 0.6 0.6)",
+      "__w": 16,
+      "__h": 16
+    }
+  },
+  "field_value": {
+    "count": 22,
+    "style": {
+      "font-size": "16px",
+      "color": "color(display-p3 0.2 0.2 0.2)",
+      "__w": 556.5,
+      "__h": 20
+    }
+  },
+  "field_value_link": {
+    "count": 2,
+    "style": {
+      "color": "color(display-p3 0.256 0.354 0.755)",
+      "__w": 113.734375,
+      "__h": 20
+    }
+  }
+}

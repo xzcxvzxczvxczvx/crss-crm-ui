@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+data/*.db-shm
+data/*.db-wal
+.vite/
+
+# audit harness outputs (keep measure.mjs + spec_*.json)
+_audit/out_*.json
+_audit/err_*.txt
+_audit/e.txt
+_audit/clickaudit.json
